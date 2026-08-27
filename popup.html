@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Workday Autofill</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Workday Autofill</h1>
+    <p class="sub">Save your info once. Fill any Workday application in one click.</p>
+  </header>
+
+  <main>
+    <button id="fillBtn" class="primary-btn">Fill this page</button>
+    <p id="status" class="status"></p>
+
+    <details open>
+      <summary>Personal info</summary>
+      <div class="grid">
+        <label>First name<input type="text" id="firstName" /></label>
+        <label>Last name<input type="text" id="lastName" /></label>
+        <label>Email<input type="email" id="email" /></label>
+        <label>Phone<input type="tel" id="phone" /></label>
+      </div>
+    </details>
+
+    <details>
+      <summary>Address</summary>
+      <div class="grid">
+        <label>Address line 1<input type="text" id="address1" /></label>
+        <label>Address line 2<input type="text" id="address2" /></label>
+        <label>City<input type="text" id="city" /></label>
+        <label>State / Province<input type="text" id="state" /></label>
+        <label>Postal / ZIP code<input type="text" id="zip" /></label>
+        <label>Country<input type="text" id="country" /></label>
+      </div>
+    </details>
+
+    <details>
+      <summary>Links</summary>
+      <div class="grid">
+        <label>LinkedIn URL<input type="text" id="linkedin" /></label>
+        <label>Website / Portfolio<input type="text" id="website" /></label>
+      </div>
+    </details>
+
+    <details>
+      <summary>Most recent education</summary>
+      <div class="grid">
+        <label>School<input type="text" id="school" /></label>
+        <label>Degree<input type="text" id="degree" /></label>
+        <label>Field of study<input type="text" id="fieldOfStudy" /></label>
+        <label>Graduation year<input type="text" id="gradYear" /></label>
+      </div>
+    </details>
+
+    <details>
+      <summary>Most recent job</summary>
+      <div class="grid">
+        <label>Company<input type="text" id="company" /></label>
+        <label>Job title<input type="text" id="jobTitle" /></label>
+      </div>
+    </details>
+
+    <button id="saveBtn" class="secondary-btn">Save profile</button>
+    <p class="note">Everything is stored only in your browser (chrome.storage.local). Nothing is sent to a server. Resume/file uploads still need to be attached manually — Chrome does not allow extensions to auto-select local files.</p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

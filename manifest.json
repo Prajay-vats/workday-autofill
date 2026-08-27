@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Workday Autofill",
+  "version": "0.1.0",
+  "description": "Save your profile once and autofill it into Workday job application forms.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "*://*.myworkdayjobs.com/*",
+    "*://*.workday.com/*",
+    "*://*.wd1.myworkdayjobs.com/*",
+    "*://*.wd3.myworkdayjobs.com/*",
+    "*://*.wd5.myworkdayjobs.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Workday Autofill"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.myworkdayjobs.com/*",
+        "*://*.workday.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
